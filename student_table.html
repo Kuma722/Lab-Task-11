@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Student Records
+        </title>
+        <link rel="mystyle" href="style.css">
+    </head>
+    <body>
+        <h1 align="center">Student Information Table</h1>
+        <table border="2px" width="800" align="center" height="300">
+            <tr>
+                <th style="background-color:lightblue;text-align:center;font-family:Georgia, 'Times New Roman', Times, serif" >Column Name</th>
+                <th style="background-color:lightblue;text-align:center;font-family:Georgia, 'Times New Roman', Times, serif">Description</th>
+                <th style="background-color:lightblue;text-align:center;font-family:Georgia, 'Times New Roman', Times, serif" colspan="6">Information</th>
+            </tr>
+            <tr style="text-align:center;padding: 40px;font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">
+                <td>Student ID</td>
+                <td>Unique ID for each student</td>
+                <td style=":center">6609</td>   
+                <td>2121</td>
+                <td>6603</td>
+                <td>6016</td>
+                <td>5630</td>
+            </tr>
+            <tr style="text-align:center;padding: 40px;font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">
+                <td>Name</td>
+                <td>Student's Full Name</td>
+                <td>Abdul Wahab</td>
+                <td>Ezaan</td>
+                <td>Ahmed</td>
+                <td>Laraib</td>
+                <td>Ahmed Saeed</td>
+            </tr>
+            <tr style="text-align:center;padding: 40px;font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">
+                <td>Age</td>
+                <td>Student's Age</td>
+                <td>18</td>
+                <td>18</td>
+                <td>19</td>
+                <td>20</td>
+                <td>19</td>
+            </tr>
+            <tr style="text-align:center;padding: 40px;font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">
+                <td>Gender</td>
+                <td>Male/Female</td>
+                <td>Male</td>
+                <td>Male</td>
+                <td>Male</td>
+                <td>Female</td>
+                <td>Male</td>
+            </tr>
+            <tr style="text-align:center;padding: 40px;font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">
+                <td>Marks</td>
+                <td>Total Marks Obtained</td>
+                <td>20</td>
+                <td>30</td>
+                <td>15</td>
+                <td>17</td>
+                <td>19</td>
+            </tr>
+            <tr style="text-align:center;padding: 40px;font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">
+                <td>City</td>
+                <td>Student's City</td>
+                <td>Rawalpindi</td>
+                <td>Peshawar</td>
+                <td>Islamabad</td>
+                <td>Sarghoda</td>
+                <td>Lahore</td>
+            </tr>
+        </table>
+        <br>
+        <br>
+        <center><section>
+            <button onclick="showStudentInfo()">Show Student Info</button>
+            <button onclick="showLabInfo()">Show Lab Info</button>
+            <button onclick="showalert()">Show Alert</button>
+        </center>
+        </section>
+        <script>
+            function showStudentInfo() {
+            console.log("Displaying student information...");
+            window.alert("This webpage displays student records in an HTML table.");
+            }
+            function showLabInfo() {
+            console.log("Displaying lab information...");
+            window.alert("Lab 11 covers HTML, CSS, and a basic introduction to JavaScript.");
+            }
+            function showalert(){
+            window.alert("Hi Abdul Wahab.");
+            }
+        </script>
+    </body>
+</html>
